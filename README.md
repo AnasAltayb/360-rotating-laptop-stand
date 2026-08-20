@@ -21,6 +21,15 @@ A low-cost ($7 USD), high-rigidity 360-degree rotating laptop stand fabricated u
 * 8x M8 Flat Washers
 * 4x High-tack non-slip rubber pads (Base adhesion)
 
+### 3D-Printed Rotor Hub Assembly (Detent Mechanism)
+The rotation interface features a 3-piece custom enclosure with an integrated ball-detent mechanism to provide tactile click feedback ("tik-tak" sensation) and rotational positioning stability:
+
+1. **Top Plate:** Upper housing connecting the top laptop tray to the rotating assembly.
+2. **Center Indexing Ring:** Stationary core ring featuring internal circumferential slots/notches that interface with the indexing ball.
+3. **Bottom Plate & Spring Channel:** Lower housing containing a spring-loaded steel ball embedded within an internal channel, maintaining continuous outward radial/axial tension against the indexing ring.
+
+The 3-piece hub housing is secured and held together using **M3 self-tapping screws** driven directly into the printed PETG pilot holes.
+
 ## Compatibility
 Tested for laptops up to 17" (Max load capacity: ~5 kg)
 
